@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/OrderMicroservice/">
+    <Project Path="OrderAPI.Infrastructure/OrderAPI.Infrastructure.csproj" />
+    <Project Path="OrderAPI/OrderAPI.csproj" />
+  </Folder>
+  <Folder Name="/ProductMicroservice/">
+    <Project Path="ProductAPI.Infrastructure/ProductAPI.Infrastructure.csproj" />
+    <Project Path="ProductAPI/ProductAPI.csproj" />
+  </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>
